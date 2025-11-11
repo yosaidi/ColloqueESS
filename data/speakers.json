@@ -1,0 +1,265 @@
+{
+  "speakers": [
+    {
+      "id": 1,
+      "name": "M. Khalid Serraj",
+      "title": "Doyen de la faculté de médecine et de pharmacie Oujda",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_07_at_23.54.21_removebg_preview_3.png"
+    },
+    {
+      "id": 2,
+      "name": "M. Abdeslam Sediki",
+      "title": "Ancien ministre de l'Emploi et des Affaires sociales",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/sediki.png"
+    },
+    {
+      "id": 3,
+      "name": "M. Jean Gatel",
+      "title": "Ancien ministre délégué à l'ESS, France",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_04_at_21.31.12.jpeg"
+    },
+    {
+      "id": 4,
+      "name": "M. Kamal Lahbib",
+      "title": "Président Observatoire Marocain de la Protection Sociale",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_04_at_21.18._16.jpeg"
+    },
+    {
+      "id": 5,
+      "name": "M. Fouad Mohamed Ammor",
+      "title": "Expert auprès de l'ONU en Économie du développement",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_04_at_21.37.04.jpeg"
+    },
+    {
+      "id": 6,
+      "name": "M. Abdelmaksoud Rachdi",
+      "title": "Sociologue et membre du CESE",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_04_at_21.39.43.jpeg"
+    },
+    {
+      "id": 7,
+      "name": "M. Mohammed Senoussi",
+      "title": "Expert international en Intelligence économique",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_04_at_21.41.29.jpeg"
+    },
+    {
+      "id": 8,
+      "name": "M. Nardi Jason",
+      "title": "Délégué général du RIPES Europe",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_04_at_21.42.55.jpeg"
+    },
+    {
+      "id": 9,
+      "name": "M. Mustapha Bouhaddou",
+      "title": "Expert international en ESS",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_04_at_21.51.48.jpeg"
+    },
+    {
+      "id": 10,
+      "name": "M. Aboubakari SYLLA",
+      "title": "Directeur Général AFRICADIR",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_04_at_22.00.11.jpeg"
+    },
+    {
+      "id": 11,
+      "name": "M. Marc-Arthur Diaye",
+      "title": "Professeur Paris 1 Sorbonne",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_04_at_22.09.02.jpeg"
+    },
+    {
+      "id": 12,
+      "name": "M. Jalal EL Moata",
+      "title": "Expert ONU en adaptation climatique",
+      "image": "https://sseaih2025.sciencesconf.org/data/pages/WhatsApp_Image_2025_11_04_at_22.12.21_1_.jpeg"
+    }
+  ],
+  "copresidents": [
+    {
+      "name": "Adil Rachdi",
+      "title": "Université Mohamed Premier Oujda, Maroc. Coordonnateur général du colloque",
+      "image": ""
+    },
+    {
+      "name": "Khaled GUESMI",
+      "title": "(CRECC – Paris School of Business, France)",
+      "image": ""
+    }
+  ],
+  "scientific_committee": [
+    {
+      "name": "Abdeslam Sediki",
+      "title": "Économiste, ancien ministre de l’emploi et Ancien enseignant chercheur à l’université Mohamed V Rabat",
+      "image": ""
+    },
+    {
+      "name": "Adil Rachdi",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Adil Maleb",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    },
+    { "name": "Jean Yves Moisseron", "title": "IRD, France", "image": "" },
+    {
+      "name": "Abdelkrim Jabri",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Khaled GUESMI",
+      "title": "CRECC – Paris School of Business, France",
+      "image": ""
+    },
+    {
+      "name": "Omar Anane",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Marc-Arthur DIAYE",
+      "title": "Université Paris 1 Panthéon-Sorbonne, France",
+      "image": ""
+    },
+    {
+      "name": "Abderrazak Elhiri",
+      "title": "Université Sidi Mohammed Ben Abdellah de Fès",
+      "image": ""
+    },
+    {
+      "name": "Tahar Elqor",
+      "title": "Université Abdelmalek Saadi Tétouan, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Soukaina Benkirane",
+      "title": "Université Sidi Mohammed Ben Abdellah de Fès",
+      "image": ""
+    },
+    {
+      "name": "Mohammed Beneseddik",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Mohamed Jidour",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Morad Zenasseni",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Mohamed Melhaoui",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Nouayti Nordine",
+      "title": "Université Mohamed V Rabat, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Redouane Esbai",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Saad AL SHAMMARI",
+      "title": "King Saud University & CRECC, KSA / France",
+      "image": ""
+    },
+    {
+      "name": "Fouad Damine",
+      "title": "Université Abdelmalek Saadi Tétouan, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Fouad BEN EL HAJ",
+      "title": "Université Sidi Mohammed Ben Abdellah de Fès",
+      "image": ""
+    },
+    {
+      "name": "Sadok EL GHOUL",
+      "title": "University of Alberta, Canada",
+      "image": ""
+    },
+    {
+      "name": "Youssef Elkouari",
+      "title": "Université Hassan II, Casablanca, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Ahmed Ouazzani",
+      "title": "Université Ibn Tofail, Kénitra, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Azouaoui Hassan",
+      "title": "Université Ibn Tofail, Kénitra, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Benyounes Baghdadi",
+      "title": "Docteur en économie Conseiller économique et financier (Ex Directeur régional des impôts)",
+      "image": ""
+    },
+    {
+      "name": "Anouar Rghioui",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    },
+    {
+      "name": "Kamal Hassani",
+      "title": "Université Mohamed Premier Oujda, Maroc",
+      "image": ""
+    }
+  ],
+  "junior_committee": [
+    { "name": "Saher Mohamed", "title": "Comité Junior", "image": "" },
+    { "name": "Eloudouki Imane Nada", "title": "Comité Junior", "image": "" },
+    { "name": "Boulahrouz Houssam", "title": "Comité Junior", "image": "" },
+    { "name": "Rachdi Chadi", "title": "Comité Junior", "image": "" },
+    { "name": "Filali Nada", "title": "Comité Junior", "image": "" },
+    { "name": "Ziani Maryam", "title": "Comité Junior", "image": "" },
+    { "name": "Rochdi Ouissal", "title": "Comité Junior", "image": "" },
+    { "name": "Chatouani Samah", "title": "Comité Junior", "image": "" },
+    { "name": "Ramdani Youssef", "title": "Comité Junior", "image": "" },
+    { "name": "Saidi Younes", "title": "Comité Junior", "image": "" },
+    { "name": "Sabaouni Aya", "title": "Comité Junior", "image": "" },
+    { "name": "Bouimajrane Wissal", "title": "Comité Junior", "image": "" },
+    { "name": "Slimi Adam", "title": "Comité Junior", "image": "" },
+    { "name": "Kaddouri Souhaila", "title": "Comité Junior", "image": "" },
+    { "name": "El Kadiri Haitam", "title": "Comité Junior", "image": "" },
+    { "name": "Messaoub Mohamed Amine", "title": "Comité Junior", "image": "" },
+    { "name": "Sandal Niama", "title": "Comité Junior", "image": "" },
+    { "name": "Amharache Salma", "title": "Comité Junior", "image": "" },
+    { "name": "Bouanouz Nabil", "title": "Comité Junior", "image": "" },
+    { "name": "Zenasni Hiba", "title": "Comité Junior", "image": "" },
+    { "name": "Shaimy Abir", "title": "Comité Junior", "image": "" },
+    { "name": "Oubencherrou Taha", "title": "Comité Junior", "image": "" },
+    { "name": "Touati Mohamed", "title": "Comité Junior", "image": "" },
+    { "name": "El Bouinany Oumaima", "title": "Comité Junior", "image": "" },
+    { "name": "Kharbouch Maroua", "title": "Comité Junior", "image": "" },
+    { "name": "Bennaceur Safia", "title": "Comité Junior", "image": "" },
+    { "name": "Babi Oumaima", "title": "Comité Junior", "image": "" },
+    { "name": "Al Jarroudi Adam", "title": "Comité Junior", "image": "" },
+    { "name": "El Ouazzani Yousra", "title": "Comité Junior", "image": "" },
+    { "name": "Gharibi Abdelilah", "title": "Comité Junior", "image": "" },
+    { "name": "ABDE RABBI Laila", "title": "Comité Junior", "image": "" },
+    { "name": "Lahmami Fatima Zahra", "title": "Comité Junior", "image": "" },
+    { "name": "Sadequi Anas", "title": "Comité Junior", "image": "" },
+    { "name": "Idali El Mahdi", "title": "Comité Junior", "image": "" },
+    { "name": "Nouhaila Arzine", "title": "Comité Junior", "image": "" },
+    { "name": "Mohamed Chahour", "title": "Comité Junior", "image": "" },
+    { "name": "Berrada Adam", "title": "Comité Junior", "image": "" }
+  ],
+  "contacts": [
+    { "name": "Adil Rachdi", "email": "rachdiadil@ump.ac.ma" },
+    { "name": "Hela Mzoughi", "email": "hela.mzoughi@fsegt.utm.tn" },
+    { "name": "Khaled Guesmi", "email": "k.guesmi@psbedu.paris" }
+  ]
+}
